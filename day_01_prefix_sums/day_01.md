@@ -9,7 +9,9 @@ Precompute pre[i] = a[0] + ... + a[i-1]. Then the sum of a[l..r] is pre[r+1] - p
 ## Complexity
 
 Build -> Time: O(n) | Space: O(n)
-Query -> O(1) | — 
+
+Query -> Time: O(1) | Space: —
+
 2D build -> Time: O(n·m) | Space: O(n·m)
 
 ## Problems
